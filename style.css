@@ -1,0 +1,36 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #eef2ff;
+    text-align: center;
+}
+
+header {
+    background: #252b5c;
+    color: white;
+    padding: 35px;
+}
+
+main {
+    background: white;
+    margin: 40px auto;
+    padding: 35px;
+    max-width: 600px;
+    border-radius: 15px;
+}
+
+a {
+    display: inline-block;
+    background: #5046e5;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+footer {
+    background: #252b5c;
+    color: white;
+    padding: 15px;
+}
